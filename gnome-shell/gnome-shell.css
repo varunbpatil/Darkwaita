@@ -3269,3 +3269,6 @@ StScrollBar {
     .login-dialog .user-widget.vertical .user-icon StIcon,
     .unlock-dialog .user-widget.vertical .user-icon StIcon {
       padding: 30px; }
+
+.popup-menu-item:focus, .popup-menu-item:selected:focus {
+  background-color: st-darken(-st-accent-color, 15%) !important; }
